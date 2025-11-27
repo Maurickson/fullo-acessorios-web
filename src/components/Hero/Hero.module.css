@@ -1,0 +1,78 @@
+.heroContainer {
+  position: relative;
+  width: 100%;
+  height: 500px; /* Altura fixa para impacto */
+  background-color: #f4f4f4; /* Fallback */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Imagem de Fundo */
+.heroImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  /* Filtro levemente escuro para o texto aparecer melhor */
+  filter: brightness(0.9);
+}
+
+/* Conteúdo (Texto) */
+.content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  color: white;
+  padding: 2rem;
+  max-width: 800px;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  font-family: "Playfair Display", serif; /* Garantindo a fonte elegante */
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  font-weight: 300;
+  margin-bottom: 2rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.ctaButton {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background-color: white;
+  color: #1a1a1a;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ctaButton:hover {
+  background-color: #1a1a1a;
+  color: white;
+}
+
+/* Responsividade para celular */
+@media (max-width: 768px) {
+  .heroContainer {
+    height: 350px;
+  }
+  .title {
+    font-size: 2rem;
+  }
+}

@@ -1,0 +1,114 @@
+/* ------------------ Layout Principal ------------------ */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+  background-color: #f7f7f7; /* Fundo levemente cinza, como na ref */
+  min-height: calc(100vh - 64px); /* Altura mínima descontando o Header */
+}
+
+/* ------------------ Navegação e Filtros (Breadcrumbs) ------------------ */
+.breadcrumbs {
+  font-size: 0.875rem; /* sm */
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.breadcrumbLink {
+  margin-right: 0.25rem;
+  color: #666;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.breadcrumbSeparator {
+  margin-right: 0.25rem;
+  color: #666;
+  display: inline-block;
+}
+
+.activeBreadcrumb {
+  font-weight: 600;
+  color: #000;
+}
+
+/* ------------------ Barra de Filtros ------------------ */
+.filterBar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.filterButton {
+  flex: 1; /* Ocupa a mesma largura */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1rem;
+  background-color: white;
+  color: #333;
+  border: 1px solid #ddd;
+  border-radius: 9999px; /* Pill shape */
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filterButton:hover {
+  border-color: #aaa;
+}
+
+/* ------------------ Grid de Produtos ------------------ */
+.productGrid {
+  display: grid;
+  /* 2 colunas em telas pequenas, 3 ou mais em desktop */
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem; /* Espaçamento entre os cards */
+}
+
+@media (min-width: 1024px) {
+  .productGrid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+  }
+}
+
+/* ------------------ Card de Produto ------------------ */
+.productCard {
+  background-color: white;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05); /* Sombra sutil */
+  transition: box-shadow 0.3s;
+}
+
+.productCard:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cardImage {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1; /* Imagem quadrada */
+  object-fit: cover;
+}
+
+.cardDetails {
+  padding: 1rem;
+  text-align: left;
+}
+
+.productName {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.productPrice {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #222;
+  margin-top: 0.5rem;
+}
